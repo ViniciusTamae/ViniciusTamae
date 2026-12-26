@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="40" viewBox="0 0 119 40" role="img" aria-labelledby="t">
+<title id="t">LinkedIn</title>
+<style>.l{font:600 14px ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#f2efe9}</style>
+<rect x="0.5" y="0.5" width="118" height="39" rx="4" fill="#0b0b0f" stroke="#55515f"/>
+<text class="l" x="16" y="25" textLength="67.2" lengthAdjust="spacing">LinkedIn</text>
+<path d="M92.2 24.5l8-8m-6 0h6v6" fill="none" stroke="#d8cdfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

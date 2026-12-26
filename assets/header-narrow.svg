@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="344" viewBox="0 0 440 344" role="img" aria-labelledby="t">
+<title id="t">@ViniciusTamae · AI Engineer. Vinicius Tamae. Desenvolvo agentes de IA e sistemas conversacionais.</title>
+<style>
+.handle{font:600 13px ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace;letter-spacing:.06em;fill:#d8cdfa}
+.name{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:86px;font-weight:800;letter-spacing:-.07em;fill:#f2efe9}
+.intro{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:16px;fill:#b7b4b1}
+@media (prefers-reduced-motion:no-preference){
+.rule{transform-box:fill-box;transform-origin:left center;animation:rule-in 660ms cubic-bezier(.2,.7,.25,1) both}
+.rise{animation:name-in 680ms 60ms cubic-bezier(.2,.7,.25,1) both}
+@keyframes rule-in{from{transform:scaleX(0)}}
+@keyframes name-in{from{transform:translateY(51.6px);opacity:0}to{transform:translateY(0);opacity:1}}
+}</style>
+<defs><clipPath id="name-window"><rect x="0" y="73" width="440" height="188.34"/></clipPath></defs>
+<rect width="440" height="344" rx="6" fill="#0b0b0f"/>
+<line x1="24" y1="28.5" x2="416" y2="28.5" stroke="#777083" stroke-width="1"/>
+<rect class="rule" x="24" y="27" width="120" height="3" fill="#d8cdfa"/>
+<text class="handle" x="24" y="62">@ViniciusTamae · AI Engineer</text>
+<g clip-path="url(#name-window)"><text class="name rise" x="20" y="152.12"><tspan x="20" dy="0">Vinicius</tspan><tspan x="20" dy="88.58">Tamae</tspan></text></g>
+<text class="intro" x="24" y="287.34"><tspan x="24" dy="0">Desenvolvo agentes de IA e</tspan><tspan x="24" dy="24">sistemas conversacionais.</tspan></text>
+</svg>

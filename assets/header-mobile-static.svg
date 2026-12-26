@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="288" viewBox="0 0 300 288" role="img" aria-labelledby="t">
+<title id="t">@ViniciusTamae · AI Engineer. Vinicius Tamae. Desenvolvo agentes de IA e sistemas conversacionais.</title>
+<style>
+.handle{font:600 12px ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace;letter-spacing:.06em;fill:#d8cdfa}
+.name{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:70px;font-weight:800;letter-spacing:-.07em;fill:#f2efe9}
+.intro{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-size:15px;fill:#b7b4b1}
+</style>
+<defs><clipPath id="name-window"><rect x="0" y="64" width="300" height="153.3"/></clipPath></defs>
+<rect width="300" height="288" rx="6" fill="#0b0b0f"/>
+<line x1="16" y1="24.5" x2="284" y2="24.5" stroke="#777083" stroke-width="1"/>
+<rect class="rule" x="16" y="23" width="96" height="3" fill="#d8cdfa"/>
+<text class="handle" x="16" y="54">@ViniciusTamae · AI Engineer</text>
+<g clip-path="url(#name-window)"><text class="name rise" x="13" y="128.4"><tspan x="13" dy="0">Vinicius</tspan><tspan x="13" dy="72.1">Tamae</tspan></text></g>
+<text class="intro" x="16" y="239.3"><tspan x="16" dy="0">Desenvolvo agentes de IA e</tspan><tspan x="16" dy="22.5">sistemas conversacionais.</tspan></text>
+</svg>

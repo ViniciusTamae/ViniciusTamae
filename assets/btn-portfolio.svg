@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="40" viewBox="0 0 161 40" role="img" aria-labelledby="t">
+<title id="t">Ver portfólio</title>
+<style>.l{font:600 14px ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#13121a}</style>
+<rect x="0.5" y="0.5" width="160" height="39" rx="4" fill="#f2efe9" stroke="#f2efe9"/>
+<text class="l" x="16" y="25" textLength="109.2" lengthAdjust="spacing">Ver portfólio</text>
+<path d="M134.2 24.5l8-8m-6 0h6v6" fill="none" stroke="#13121a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
