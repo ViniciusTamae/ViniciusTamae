@@ -64,7 +64,7 @@
     <source media="(max-width: 767px)" srcset="assets/activity-medium.svg">
     <source media="(max-width: 925px)" srcset="assets/activity-narrow.svg">
     <source media="(max-width: 1189px)" srcset="assets/activity-medium.svg">
-    <img src="assets/activity.svg" width="100%" alt="Calendário público de contribuições de ViniciusTamae: 63 contribuições no último ano, atualizado em 26 dez. 2026. Dias ativos em julho, agosto, outubro e novembro de 2026.">
+    <img src="assets/activity.svg" width="100%" alt="Calendário público de contribuições de ViniciusTamae: 65 contribuições no último ano, atualizado em 26 dez. 2026. Dias ativos em julho, agosto, outubro, novembro e dezembro de 2026.">
   </picture>
 </p>
 <!-- atividade:fim -->
